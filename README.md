@@ -1,8 +1,5 @@
 <div align="center">
 
-<p>
-<img src="https://img.shields.io/badge/SPECIALTY-AI%20%C2%B7%20ML%20%C2%B7%20FULL--STACK-18181B?style=flat-square&labelColor=FF5500" alt="Specialty: RAG, ML & Full-Stack" /> 
-</p>
 
 <h1>Boufas Mohamed Akram</h1>
 
