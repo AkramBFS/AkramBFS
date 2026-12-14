@@ -31,7 +31,7 @@ Selected Work
     <td colspan="2" align="center">
       <br>
       <a href="https://github.com/AkramBFS/GemmaTH">
-<img src="https://img.shields.io/badge/%E2%98%85%20WINNER-HACKTOBERFEST%202026%20%C2%B7%20MLH%20HACKATHON-84C922?style=for-the-badge&labelColor=18181B" alt="Winner Hacktoberfest 2026 MLH Hackathon" />
+<img src="https://img.shields.io/badge/%E2%98%85%20WINNER-HACKTOBERFEST%202026%20%C2%B7%20MLH%20HACKATHON-D97706?style=for-the-badge&labelColor=18181B" alt="Winner Hacktoberfest 2026 MLH Hackathon" />
       </a>
       <h3>📐 <a href="https://bfsb.vercel.app/">GemmaTH  Video &amp; Notes Study Workspace</a></h3>
       <p>
