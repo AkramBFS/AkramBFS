@@ -4,9 +4,9 @@
 <h1>Boufas Mohamed Akram</h1>
 
 <p>
-  <i>Salt and Sugar look the same, I learned that from experience.</i><br>
+  <i>Salt and Sugar look the same, can you tell the difference?</i><br>
   <p align="center">
-  <sub>Not a metaphor, actively powering through a mug of salted tea as I make this readme.</sub>
+  <sub>Well I can't. I write this as I sip on a mug of salted tea.</sub>
 </p>
   <sub>CS graduate and AI master's student at the <b>University of Constantine 2</b>, building useful software and AI systems.</sub>
 </p>
